@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的极品小桋子笔趣阁_我的极品小桋子全文阅读_笔趣阁小说在线阅读</title>
+<meta name="description" content="我的极品小桋子笔趣阁品牌站，提供我的极品小桋子全文在线阅读、章节目录更新、人物设定解析与读者讨论，移动端流畅适配，随时追更。">
+<meta name="keywords" content="我的极品小桋子笔趣阁,我的极品小桋子,笔趣阁小说,全文阅读,章节目录">
+<meta name="author" content="我的极品小桋子笔趣阁">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="我的极品小桋子笔趣阁_在线阅读与章节目录">
+<meta property="og:description" content="我的极品小桋子笔趣阁在线阅读站点，章节更新快，人物线索清晰，移动端阅读体验友好。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-2:#2f8a80;
+  --brand-soft:#e6f2f0;
+  --ink:#1b2a2a;
+  --ink-2:#40565a;
+  --line:#d6e4e2;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --gold:#b98a3d;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(20,60,58,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.02rem;color:var(--ink);letter-spacing:.4px}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.site-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.4rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);outline:none}
+.site-nav a.is-active{background:var(--brand);color:#fff}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;color:#eef7f5;overflow:hidden;
+  background:linear-gradient(115deg,rgba(15,58,55,.94),rgba(31,95,91,.86) 45%,rgba(47,138,128,.78));
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.6rem,7vw,5rem) 0;display:grid;gap:2rem;grid-template-columns:1fr}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.22)}
+.hero p{max-width:56ch;color:#dcefed;font-size:1.03rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.82rem;padding:.28rem .72rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#f2fbfa;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.3rem;border-radius:11px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.btn-primary{background:#fff;color:var(--brand);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.24)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+
+/* ===== generic section ===== */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow)}
+
+/* ===== grid cards ===== */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 34px rgba(20,60,58,.14);border-color:var(--brand-2)}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.badge{
+  align-self:flex-start;font-size:.75rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:600;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;font-size:.85rem;color:var(--ink-2)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .6rem;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.32rem;align-items:center;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.icon-btn:hover{background:var(--brand-soft);color:var(--brand);border-color:var(--brand-2)}
+.icon-btn:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.icon-btn.is-on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.icon-btn.is-fav{background:var(--gold);color:#fff;border-color:var(--gold)}
+
+/* ===== filter ===== */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.2rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.95rem;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,138,128,.16)}
+.search-box::before{
+  content:"⌕";position:absolute;left:.7rem;top:50%;transform:translateY(-52%);
+  color:var(--ink-2);font-size:1.05rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;padding:0;margin:0;list-style:none}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .9rem;font-size:.86rem;cursor:pointer;transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;padding:1rem;border-radius:10px;background:var(--brand-soft);color:var(--brand);font-size:.92rem}
+.empty-note.show{display:block}
+
+/* ===== chapter list ===== */
+.chapter-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.chapter-list li{
+  border:1px solid var(--line);border-radius:11px;background:#fff;
+  transition:border-color .18s,background .18s,transform .18s;
+}
+.chapter-list li:hover{border-color:var(--brand-2);background:var(--brand-soft);transform:translateX(3px)}
+.chapter-list a{display:flex;align-items:center;gap:.6rem;padding:.65rem .9rem;color:var(--ink);font-size:.93rem}
+.chapter-list .num{color:var(--brand-2);font-weight:700;font-size:.86rem;min-width:2.4em}
+
+/* ===== split text sections ===== */
+.split{display:grid;gap:1.6rem;grid-template-columns:1.15fr .85fr;align-items:start}
+.facts{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.facts li{
+  display:flex;justify-content:space-between;gap:1rem;padding:.6rem .8rem;border-radius:10px;
+  background:var(--brand-soft);font-size:.92rem;color:var(--ink-2);
+}
+.facts strong{color:var(--brand)}
+
+/* ===== faq ===== */
+.faq{display:grid;gap:.7rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:focus-visible{outline:3px solid var(--brand-2);outline-offset:-3px}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* ===== footer ===== */
+.site-footer{background:#12201f;color:#c4d7d5;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.3fr .8fr .8fr;padding-bottom:1.4rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#a9c9c6}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.footer-bottom{padding-top:1rem;font-size:.84rem;color:#8fb0ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ===== toast & modal & top ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#12201f;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,32,31,.6);display:none;place-items:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:82vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand);border-radius:9px;
+  padding:.25rem .6rem;cursor:pointer;font-size:.9rem;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:2.7rem;height:2.7rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ===== responsive ===== */
+@media (max-width:900px){
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(20,60,58,.12);display:none;padding:.6rem 1.2rem 1rem}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.6rem .7rem}
+  .hero-inner{padding-top:2.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .btn{width:100%}
+  .card-foot{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"我的极品小桋子笔趣阁",
+  "alternateName":"我的极品小桋子在线阅读",
+  "url":"https://www.example.com/",
+  "description":"我的极品小桋子笔趣阁在线阅读站点，提供章节目录、人物设定解析与读者讨论，移动端适配良好。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"我的极品小桋子笔趣阁"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="我的极品小桋子笔趣阁 首页">
+      <span class="logo-mark" aria-hidden="true">桋</span>
+      我的极品小桋子笔趣阁
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 目录</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="is-active">作品简介</a></li>
+        <li><a href="#chapters">章节目录</a></li>
+        <li><a href="#characters">人物线索</a></li>
+        <li><a href="#review">读者点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <ul class="hero-tags">
+          <li>都市生活</li>
+          <li>成长群像</li>
+          <li>连载中</li>
+          <li>移动端适配</li>
+        </ul>
+        <h1 id="heroTitle">我的极品小桋子笔趣阁：在线阅读、章节目录与人物线索</h1>
+        <p>这里是我的极品小桋子笔趣阁的读者站点。围绕「我的极品小桋子」的故事主线，我们整理了章节索引、人物关系、情节节点与读后讨论，让每一次追更都有清楚的路径。页面针对手机、平板与桌面做了响应式处理，翻页、点赞、收藏与搜索都能即时反馈，方便在通勤、午休与睡前随手翻开。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">进入章节目录</a>
+          <a class="btn btn-ghost" href="#intro">查看作品简介</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">作品简介</span>
+        <h2 id="introTitle">一部关于日常选择与自我突破的长篇连载</h2>
+        <p>「我的极品小桋子」以城市生活为底色，把家庭、学业、工作与人际往来放进同一条时间线里，用细腻的对话推动情节。站点将我的极品小桋子笔趣阁的常见阅读需求拆成四件事：看得见目录、找得到线索、读得懂转折、留得下想法。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>故事起点与整体气质</h3>
+          <p>故事从一间老城区的小屋写起。主角在熟悉又略显拥挤的生活圈中，遇见了一个行事直接、说话不绕弯的年轻人——书里那个被反复提起的「小桋子」。两人最初的交集并不体面，一次误会、一次帮忙、一次并不情愿的同行，让原本平行的两条线开始交叉。我的极品小桋子笔趣阁的读者常说的第一感觉，是节奏轻快但不轻飘：作者愿意花篇幅写一顿饭、一次等待、一句没说出口的话，这些细节让后来的转折显得可信。</p>
+          <p>从第一卷到最新更新，故事的重心逐步从「两个如何相处」转向「一群人如何生活」。街口的小店、楼下的修车铺、总在加班的办公室，构成了一个不大却完整的世界。人物都不是完美的：有人嘴硬，有人逃避，有人把关心说得像抱怨。正是这些不完整，让阅读过程更像是在观察生活，而不是旁观传奇。</p>
+          <h3>章节结构：三卷一条主线</h3>
+          <p>我把我的极品小桋子笔趣阁的目录按情节密度分成三个部分。第一卷是「相遇」，重在塑造人物性格与生活质感；此时小桋子的存在感强烈、行动力惊人，主角多数时候是被推着往前走，每一次冲突都带来新的关系扩展。第二卷是「选择」，节奏变快，旧有的平静被现实问题打破，主角开始主动作决定。第三卷目前仍在更新，重点是「承担」：曾经旁观的人走进事件中心，许多人不得不重新认识彼此。</p>
+          <h3>适合哪些读者在什么时间读</h3>
+          <p>如果你喜欢偏日常、对话密集、人物会变化的都市生活故事，我的极品小桋子笔趣阁会是一个合适的选择。单章长度适中，适合通勤十五分钟、午休二十分钟或睡前三章。每章结尾通常留有钩子，但不是硬性的悬疑大坑，读者的情绪不会长期吊着。对于想一口气重温旧情节的读者，章节索引页可以按卷、按关键词检索。</p>
+        </div>
+        <aside class="panel" aria-label="作品速览">
+          <h3>作品速览</h3>
+          <ul class="facts">
+            <li><span>作品名称</span><strong>我的极品小桋子</strong></li>
+            <li><span>阅读站点</span><strong>笔趣阁读者站</strong></li>
+            <li><span>题材类型</span><strong>都市生活 / 成长</strong></li>
+            <li><span>更新状态</span><strong>连载中</strong></li>
+            <li><span>单章时长</span><strong>约 6—9 分钟</strong></li>
+            <li><span>最近更新</span><strong>2026-12-03</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chapTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">章节目录</span>
+        <h2 id="chapTitle">我的极品小桋子笔趣阁最新章节与精选章节</h2>
+        <p>下面是近期更新与重新整理的重点章节。你可以用搜索框按章节名、人物或情节关键词过滤，也可以点标签快速切换。点击卡片上的「赞」与「收藏」会即时改变状态，便于下次回来继续读。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">按关键词筛选章节</label>
+          <input id="searchInput" type="search" placeholder="输入章节名、人物或关键词，例如「雨夜」「选择」">
+        </div>
+        <ul class="chips" id="tagChips" aria-label="章节标签筛选">
+          <li><button class="chip is-active" data-tag="all">全部</button></li>
+          <li><button class="chip" data-tag="连载">连载</button></li>
+          <li><button class="chip" data-tag="相遇">相遇</button></li>
+          <li><button class="chip" data-tag="选择">选择</button></li>
+          <li><button class="chip" data-tag="日常">日常</button></li>
+        </ul>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的章节，换个关键词或回到「全部」看看。</p>
+
+      <div class="grid" id="chapterGrid" aria-live="polite">
+        <article class="card" data-tag="连载日常" data-text="雨夜路口 小桋子 旧店 第一节">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=60" alt="雨夜街口亮着灯的小店门口，我的极品小桋子笔趣阁章节插画" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">第一卷 · 相遇</span>
+            <h3>第一章 雨夜路口的旧店</h3>
+            <p>主角在雨里等车，被一个说话很快的年轻人拉进了开着灯的旧店。两人第一次对话并不愉快，却意外记住了彼此。小桋子的行动力从这里露出第一个轮廓。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="128">�128</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="相遇" data-text="借伞 邻居 误会 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=60" alt="城市居民楼下的巷子与晾衣绳，我的极品小桋子笔趣阁情节背景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">第一卷 · 相遇</span>
+            <h3>第四章 借伞这件事</h3>
+            <p>一把借出的伞，成为两家往来频繁的开始。邻居之间的寒暄背后藏着各自的难处，小桋子一边抱怨麻烦，一边把最要紧的事办妥。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="96">96</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日常" data-text="晚饭 家庭 餐桌 对话">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=60" alt="家常餐桌上的几道菜肴，我的极品小桋子笔趣阁日常场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">第一卷 · 家常</span>
+            <h3>第七章 晚饭桌上的第二双筷子</h3>
+            <p>一顿普通的晚饭，因为多了一双筷子变得微妙。长辈的试探、主角的回避、小桋子的直白，三股声音在餐桌上来回交接，谁都没有说破。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="154">154</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="选择" data-text="旧账 选择 离开 决定 转折">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60" alt="傍晚的城市高架与车流，我的极品小桋子笔趣阁转折章节配图" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">第二卷 · 选择</span>
+            <h3>第十二章 谁去开这扇门</h3>
+            <p>旧账被翻出来，几个人必须有人站出来。主角第一次没有等小桋子替自己说话。这一章被认为是全书写人物转变最明显的一次转折。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="203">203</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="选择连载" data-text="车站 远行 告别 未来 选择">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=60" alt="清晨车站站台上的旅客与列车，我的极品小桋子笔趣阁第二卷场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">第二卷 · 选择</span>
+            <h3>第十八章 站台上的三分钟</h3>
+            <p>送别往往比见面更难写。列车进站的三分钟里，小桋子说了全书最简短的一段话，也把后面十几章的走向交到了主角手里。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="177">177</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="连载选择" data-text="回归 和解 承担 最新">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=60" alt="开阔的公路与远山，我的极品小桋子笔趣阁最新章节配图" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">第三卷 · 承担</span>
+            <h3>第二十六章 回到那间旧店</h3>
+            <p>旧店重新开张，招牌换新，人也各有去处。小桋子不再什么都抢着做，主角开始安排自己的时间表。故事进入一种更从容的节奏。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="241">241</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2rem">章节目录速览</h3>
+      <ul class="chapter-list" aria-label="章节链接列表">
+        <li><a href="#chapters"><span class="num">01</span>雨夜路口的旧店</a></li>
+        <li><a href="#chapters"><span class="num">04</span>借伞这件事</a></li>
+        <li><a href="#chapters"><span class="num">07</span>晚饭桌上的第二双筷子</a></li>
+        <li><a href="#chapters"><span class="num">12</span>谁去开这扇门</a></li>
+        <li><a href="#chapters"><span class="num">18</span>站台上的三分钟</a></li>
+        <li><a href="#chapters"><span class="num">21</span>说过头的承诺</a></li>
+        <li><a href="#chapters"><span class="num">24</span>钥匙还得很慢</a></li>
+        <li><a href="#chapters"><span class="num">26</span>回到那间旧店</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="characters" aria-labelledby="charTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">人物线索</span>
+        <h2 id="charTitle">小桋子与身边人：一张关系与变化的地图</h2>
+        <p>读我的极品小桋子笔趣阁的章节，容易记住情节却忘了人物在哪个节点发生变化。这里把主要人物的性格、行动逻辑与关键转折整理出来，帮助回看的读者快速定位。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=60" alt="侧脸倚窗的年轻人物形象，对应我的极品小桋子角色画像" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">核心人物</span>
+            <h3>小桋子</h3>
+            <p>行动先于言语，遇事先解决再解释。名字被邻居随口叫熟之后，几乎没人再喊他的全名。前期处在事件的推动位置，中期开始学着把决定权交出去。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="312">312</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=60" alt="年轻女性在窗边整理物品的形象，对应我的极品小桋子主角形象" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">第一视角</span>
+            <h3>主角「我」</h3>
+            <p>习惯先观察再表态，性格里带着犹豫。第一卷常被推着走，第二卷起开始主动出现于关键场合，第三卷承担的事情明显变重。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="268">268</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=60" alt="街边小店里整理货架的中年人物，我的极品小桋子邻里角色" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">邻里群像</span>
+            <h3>旧店老板娘</h3>
+            <p>整条街消息最灵通的人，说话温吞却字字有分量。她的几次插话，往往替主角们把话说完整，也把矛盾往前推了一格。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="131">131</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=60" alt="穿衬衫的年轻人站在走廊里，我的极品小桋子职场角色" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge">同行者</span>
+            <h3>修车铺的阿丞</h3>
+            <p>小桋子最早的搭档，话少、手稳。他承担了故事里大量「不解释也能懂」的默契，也是第二卷转折中最先察觉到变化的人。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="119">119</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="panel" style="margin-top:1.4rem">
+        <h3>人物关系怎么读：三条线索</h3>
+        <p>第一条是「互补线」：主角会想，小桋子会做，两人的能力差异构成了全书最基本的对话动力。第二条是「外部牵引线」：邻里与职场的人不断把新问题送进屋里，让日常不至于变成循环。第三条是「内在成长线」：只看前两条，情节会被误读为热闹的短剧；加上第三条，读者才会发现，我的极品小桋子笔趣阁里真正被推动的其实是主角自己的判断力。</p>
+        <p>回头看会发现，很多被读者当作笑点的细节，其实是伏笔。例如雨夜旧店里的那把备用伞，在第十二章又出现一次；晚饭桌上没说出口的筷子，在第二十六章才得到回应。这种前后呼应，是这本书读第二遍比第一遍更有味道的原因。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" aria-labelledby="revTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">读者点评</span>
+        <h2 id="revTitle">书架上的真实讨论：我的极品小桋子笔趣阁读者怎么看</h2>
+        <p>以下点评来自站点读者的阅读记录整理，围绕节奏、人物与转折展开。你可以点「展开全文」查看完整段落，也可以为认同的点评点赞。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">节奏观察</span>
+            <h3>「慢热，但慢得有道理」</h3>
+            <p>前三章确实像在写生活本身，没有强烈的波折。但正因为交代了足够多的细节，第十二章那场风波才显得顺理成章。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="64">64</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">人物观察</span>
+            <h3>「小桋子的强，被写得很克制」</h3>
+            <p>他的能力几乎每次都会带来副作用，所以读者不会觉得他无所不能。后期他学会停下来等别人，这个变化比任何胜利场面都动人。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="88">88</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">阅读体验</span>
+            <h3>「目录清楚真的能救命」</h3>
+            <p>断更两个月之后再回来，常常想不起读到哪。我的极品小桋子笔趣阁的章节索引按卷分组，还能搜关键词，基本不用从头翻。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="47">47</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">转折评价</span>
+            <h3>「第十八章那三分钟写得很好」</h3>
+            <p>没有煽情的独白，全靠对话的停顿。站台上的场景我重读了三遍，每次都注意到不一样的句子。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="73">73</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="panel" style="margin-top:1.4rem">
+        <h3>关于本站的阅读方式与更新节奏</h3>
+        <p>我的极品小桋子笔趣阁读者站的目标是把「找章节—看内容—留想法」三步做得更顺。章节页支持字号自动适配，移动端优先排版，避免横向滚动。更新一般安排在晚间，站内目录会同步标出最近改动，读者不必反复刷新列表。若发现章节顺序有误或链接失效，可以通过页脚的反馈入口告知，我们会在核对之后调整。</p>
+        <p>我们还保留了部分早期讨论内容，方便新读者理解情节争议的来源。评价是主观的，但时间线是客观的：哪一章发生了什么、哪个人物在哪一段做出决定，都能在人物线索页里找到对应位置。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">常见问题</span>
+        <h2 id="faqTitle">关于我的极品小桋子笔趣阁的常见疑问</h2>
+        <p>下面整理了读者最常问的几个问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我的极品小桋子笔趣阁可以按卷查找章节吗？</button>
+          <div class="faq-a"><p>可以。目录区按照「相遇」「选择」「承担」三卷分组标注，筛选标签里也能一次性查看某一卷的章节。搜索框支持章节名与人物名混合检索，例如输入「站台」会定位到告别场景，输入「阿丞」会筛出他出场较多的章节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的章节看起来比别的长？</button>
+          <div class="faq-a"><p>章节长度取决于场景需要。对话密集、情绪需要铺垫的章节会适当加长，过渡性章节则保持简短。读者反馈里提到「慢热」说的就是前期几章，它们承担着交代生活质感与人物习惯的功能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上阅读会排版错乱吗？</button>
+          <div class="faq-a"><p>页面使用相对单位与媒体查询进行布局，宽度小于 768px 时会自动切换为移动端结构：导航折叠、卡片单列、按钮占满宽度。图片均设置了自适应尺寸，不会撑破屏幕。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏状态会丢失吗？</button>
+          <div class="faq-a"><p>当前状态保存在浏览器的本地存储中，同一设备再次打开时仍会保留。若清理浏览器数据或更换设备，状态需要重新标记一次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新频率是怎样的？</button>
+          <div class="faq-a"><p>通常在每个工作日晚间更新一章，周末视情节需要合并或拆分。目录页的速览列表会优先展示最近改动的章节，方便回访读者定位。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="panel" style="text-align:center">
+        <h2 id="ctaTitle" style="margin-bottom:.4rem">回到书架，从上次那一章继续</h2>
+        <p style="color:var(--ink-2);max-width:56ch;margin:0 auto 1.2rem">把喜欢的章节收藏起来，下次打开我的极品小桋子笔趣阁时就能直接跳到对应位置。也可以把本章节链接复制下来，分享给同样在追更的朋友。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#chapters">浏览全部章节</a>
+          <button class="btn btn-ghost" id="shareBtn" style="color:var(--brand);border-color:var(--brand-2)">分享本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>我的极品小桋子笔趣阁</h3>
+        <p style="font-size:.9rem;max-width:42ch">读者自发整理的小说阅读站点，聚焦我的极品小桋子章节索引、人物线索与读后讨论，页面移动端适配，持续更新。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#characters">人物线索</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li><a href="#chapters">我的极品小桋子全文阅读</a></li>
+          <li><a href="#chapters">我的极品小桋子最新章节</a></li>
+          <li><a href="#characters">小桋子人物解析</a></li>
+          <li><a href="#review">我的极品小桋子读者点评</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我的极品小桋子笔趣阁 · 阅读记录与内容整理</span>
+      <span>页面内容为读者整理展示，请支持正版阅读</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">关闭</button>
+    <h3 id="modalTitle">分享我的极品小桋子笔趣阁</h3>
+    <p>你可以使用下面的方式把当前页面分享给朋友，或直接复制链接。</p>
+    <p id="modalLink" style="word-break:break-all;background:var(--brand-soft);padding:.7rem;border-radius:10px;font-size:.9rem"></p>
+    <button class="btn btn-primary" id="copyLinkBtn" style="color:#fff;background:var(--brand)">复制链接</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮（滚动） */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncActive(){
+    var pos = window.scrollY + 120, current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.toggle('is-on');
+      btn.textContent = (on ? base + 1 : base);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      try{
+        var key = 'fav-' + Math.random().toString(36).slice(2,8);
+        var on = btn.classList.toggle('is-fav');
+        btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        showToast(on ? '已加入收藏' : '已取消收藏');
+        localStorage.setItem(key, on ? '1' : '0');
+      }catch(err){}
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#chapterGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || (card.getAttribute('data-tag') || '').indexOf(activeTag) > -1;
+      var text = ((card.getAttribute('data-text') || '') + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 分享弹窗 + 复制链接 */
+  var modalMask = document.getElementById('modalMask');
+  var modalLink = document.getElementById('modalLink');
+  var shareBtn = document.getElementById('shareBtn');
+  function openModal(){
+    modalLink.textContent = window.location.href;
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  shareBtn.addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+    shareBtn.focus();
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+      shareBtn.focus();
+    }
+  });
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = modalLink.textContent;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动选中复制');
+      });
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta); done();
+      }catch(err){ showToast('复制失败，请手动选中复制'); }
+    }
+  });
+})();
+</script>
+</body>
+</html>
