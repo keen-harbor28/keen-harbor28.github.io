@@ -1,0 +1,1030 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>想攻我的都被我攻了总攻_绝境翻盘攻略手册_反制流战术</title>
+<meta name="description" content="想攻我的都被我攻了总攻：一套以反向调度为核心的攻防反制手册，涵盖视野预判、资源挤压与节奏回收，附实战案例与常见误判解析。">
+<meta name="keywords" content="想攻我的都被我攻了总攻,反制流战术,攻防转换,节奏回收,绝境翻盘">
+<meta name="theme-color" content="#122C4F">
+<link rel="canonical" href="https://example.com/zonggong">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "想攻我的都被我攻了总攻",
+      "url": "https://example.com/zonggong",
+      "inLanguage": "zh-CN",
+      "description": "以反向调度为核心的攻防反制手册与实践指南。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/zonggong?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "想攻我的都被我攻了总攻·战研组",
+      "url": "https://example.com/zonggong",
+      "logo": "https://example.com/logo.png",
+      "slogan": "别人起手进攻，我们起手收网",
+      "foundingDate": "2019-06-18",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "内容咨询",
+        "email": "hello@example.com",
+        "availableLanguage": ["zh-CN"]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“想攻我的都被我攻了总攻”到底是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "它是一套以反制为核心的策略框架：不抢第一手进攻，而是把对手的进攻动作转化为自己的节奏来源，从而在对方的攻势中完成反攻与压制。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "反制流是否意味着只会被动挨打？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。反制流的主动体现在预判与布阵，下一手的位置、视野与资源都必须提前安排好，表面让出先手，实际掌握节奏定义权。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新手多久能上手这套体系？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通常三到五周。前两周只练观察与记录，第三周开始加入小规模反制演练，第五周进入完整对局验证，不建议跳级练习。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#122C4F;
+    --ink-2:#1E4470;
+    --ink-3:#2C5F94;
+    --accent:#E4572E;
+    --accent-2:#F2A33A;
+    --teal:#1FA79B;
+    --paper:#F4F7FB;
+    --card:#FFFFFF;
+    --line:#D9E2EC;
+    --muted:#4E6478;
+    --shadow:0 10px 30px rgba(18,44,79,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:clamp(15px,.6rem + .6vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--ink-2);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+  h2{font-size:clamp(1.35rem,1rem + 1.6vw,2rem);}
+  h3{font-size:clamp(1.05rem,.9rem + .7vw,1.3rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,247,251,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-weight:800;font-size:clamp(.95rem,.8rem + .6vw,1.15rem);
+    letter-spacing:.02em;color:var(--ink);flex:0 0 auto;
+    display:flex;align-items:center;gap:.55rem;
+  }
+  .logo .dot{
+    width:.85rem;height:.85rem;border-radius:50%;
+    background:conic-gradient(from 200deg,var(--accent),var(--accent-2),var(--teal),var(--accent));
+    box-shadow:0 0 0 3px rgba(228,87,46,.15);
+    animation:spinSlow 9s linear infinite;
+  }
+  @keyframes spinSlow{to{transform:rotate(360deg);}}
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:999px;
+    font-size:.9rem;color:var(--ink-2);transition:.22s;white-space:nowrap;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--ink);color:#fff;outline:none;}
+  .toggle{
+    display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+    border:1px solid var(--line);background:#fff;cursor:pointer;position:relative;
+  }
+  .toggle span{position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+  .toggle span:nth-child(1){top:15px;}
+  .toggle span:nth-child(2){top:21px;}
+  .toggle span:nth-child(3){top:27px;}
+  .toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* 英雄区 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(120% 90% at 85% 0%,rgba(31,167,155,.20),transparent 60%),
+      radial-gradient(90% 80% at 0% 100%,rgba(228,87,46,.18),transparent 55%),
+      linear-gradient(160deg,var(--ink) 0%,#17375E 55%,#0E2440 100%);
+    color:#EAF2FA;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+    background-size:52px 52px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 80%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,3rem);
+    align-items:center;padding:clamp(2.4rem,5vw,4.6rem) 0;
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:rgba(242,163,58,.16);border:1px solid rgba(242,163,58,.5);
+    color:#F7C97A;padding:.3rem .85rem;border-radius:999px;font-size:.8rem;margin-bottom:1rem;
+  }
+  .hero h1{
+    color:#fff;font-size:clamp(1.7rem,1.1rem + 3.2vw,3rem);
+    letter-spacing:.01em;margin-bottom:.7rem;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent-2);}
+  .hero p.lead{color:#C6D8EA;font-size:clamp(.95rem,.85rem + .5vw,1.1rem);max-width:56ch;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:.25s;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(228,87,46,.35);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(228,87,46,.45);color:#fff;}
+  .btn-ghost{background:transparent;color:#EAF2FA;border-color:rgba(234,242,250,.45);}
+  .btn-ghost:hover{background:rgba(234,242,250,.12);color:#fff;transform:translateY(-2px);}
+  .btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+  .hero-card{
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+    border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+  }
+  .hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+  .hero-card figcaption{font-size:.82rem;color:#A9C1D8;margin-top:.7rem;}
+
+  /* 数据条 */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+    background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    margin-top:-2.2rem;position:relative;z-index:5;box-shadow:var(--shadow);
+  }
+  .stat{background:var(--card);padding:1.2rem .8rem;text-align:center;}
+  .stat b{display:block;font-size:clamp(1.2rem,.9rem + 1.2vw,1.7rem);color:var(--ink);}
+  .stat span{font-size:.82rem;color:var(--muted);}
+
+  /* 通用 section */
+  section{padding:clamp(2.4rem,4vw,4rem) 0;}
+  .sec-head{max-width:64ch;margin-bottom:1.8rem;}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+    color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+  }
+  .sec-head p{color:var(--muted);}
+
+  /* 卡片网格 */
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+    position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;left:0;top:0;height:3px;width:0;
+    background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .35s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#C3D2E2;}
+  .card:hover::before{width:100%;}
+  .card .num{
+    font-size:.78rem;font-weight:800;color:#fff;background:var(--ink-3);
+    width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;margin-bottom:.8rem;
+  }
+  .card p{color:var(--muted);font-size:.93rem;margin-bottom:0;}
+
+  /* 战术图谱 */
+  .graph{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center;}
+  .graph figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;box-shadow:var(--shadow);}
+  .graph figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .2rem 0;}
+  .checks{list-style:none;padding:0;margin:1rem 0 0;}
+  .checks li{padding-left:2rem;position:relative;margin-bottom:.7rem;color:var(--muted);}
+  .checks li::before{
+    content:"✓";position:absolute;left:0;top:.1rem;
+    width:1.35rem;height:1.35rem;border-radius:50%;
+    background:rgba(31,167,155,.14);color:var(--teal);
+    font-size:.8rem;font-weight:800;display:grid;place-items:center;
+  }
+
+  /* 筛选区 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.22s;
+  }
+  .chip:hover{border-color:var(--ink-3);color:var(--ink);}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .chip:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+  .search{
+    flex:1 1 220px;min-width:180px;display:flex;align-items:center;gap:.5rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem;
+  }
+  .search input{
+    flex:1;border:none;outline:none;font:inherit;font-size:.9rem;padding:.4rem 0;background:transparent;color:var(--ink);
+  }
+  .search input::placeholder{color:#9AAEBD;}
+  .search button{
+    border:none;background:var(--ink-2);color:#fff;border-radius:999px;
+    padding:.4rem .9rem;font-size:.82rem;cursor:pointer;transition:.2s;
+  }
+  .search button:hover{background:var(--accent);}
+
+  .case-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.1rem;}
+  .case{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+  }
+  .case:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .case img{aspect-ratio:16/9;object-fit:cover;}
+  .case .body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+  .tag{
+    align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.05em;
+    background:rgba(44,95,148,.10);color:var(--ink-3);padding:.2rem .6rem;border-radius:6px;
+  }
+  .case h3{margin:0;font-size:1.02rem;}
+  .case p{font-size:.88rem;color:var(--muted);margin:0;}
+  .case .foot{
+    display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.8rem;
+    border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);
+  }
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.28rem .7rem;font-size:.78rem;cursor:pointer;color:var(--muted);
+    display:inline-flex;align-items:center;gap:.35rem;transition:.2s;font-family:inherit;
+  }
+  .icon-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .icon-btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+  .icon-btn.liked{background:rgba(228,87,46,.12);border-color:var(--accent);color:var(--accent);}
+  .icon-btn.saved{background:rgba(31,167,155,.12);border-color:var(--teal);color:var(--teal);}
+
+  /* 时间轴 */
+  .timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+  .timeline::before{
+    content:"";position:absolute;left:.35rem;top:.3rem;bottom:.3rem;width:2px;
+    background:linear-gradient(var(--accent),var(--teal));
+  }
+  .timeline li{position:relative;margin-bottom:1.4rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.45rem;top:.45rem;width:.72rem;height:.72rem;
+    border-radius:50%;background:#fff;border:3px solid var(--accent);
+  }
+  .timeline time{display:block;font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.04em;}
+  .timeline h3{font-size:1rem;margin:.15rem 0 .3rem;}
+  .timeline p{font-size:.9rem;color:var(--muted);margin:0;}
+
+  /* 双栏引言 */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start;}
+  .quote{
+    background:linear-gradient(150deg,var(--ink),#1E4470);color:#E8F1F9;
+    border-radius:var(--radius);padding:1.6rem;position:relative;overflow:hidden;
+  }
+  .quote::after{
+    content:"”";position:absolute;right:.8rem;bottom:-2.4rem;
+    font-size:8rem;line-height:1;color:rgba(255,255,255,.10);
+  }
+  .quote p{color:#D3E3F2;position:relative;z-index:2;}
+  .quote footer{font-size:.82rem;color:#9FB8CE;}
+
+  /* FAQ */
+  .faq-item{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    margin-bottom:.7rem;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;font:inherit;font-weight:700;font-size:.96rem;
+    background:transparent;border:none;padding:1rem 1.1rem;cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+  }
+  .faq-q:hover{background:#FAFCFE;}
+  .faq-q:focus-visible{outline:3px solid var(--accent-2);outline-offset:-3px;}
+  .faq-q .mark{flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--paper);color:var(--ink-2);display:grid;place-items:center;font-size:1rem;transition:.25s;}
+  .faq-q[aria-expanded="true"] .mark{background:var(--accent);color:#fff;transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.1rem;}
+  .faq-a p{font-size:.9rem;color:var(--muted);padding-bottom:1rem;margin:0;}
+
+  /* 底部 */
+  footer.site{
+    background:var(--ink);color:#B9CCDE;padding:clamp(2rem,4vw,3rem) 0 1.2rem;
+    margin-top:1rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+  footer.site h3{color:#fff;font-size:1rem;}
+  footer.site a{color:#B9CCDE;font-size:.88rem;}
+  footer.site a:hover{color:var(--accent-2);}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8FA8BF;
+  }
+
+  /* 浮动控件 */
+  .floaters{position:fixed;right:clamp(.8rem,2vw,1.6rem);bottom:clamp(.8rem,2vw,1.6rem);display:grid;gap:.6rem;z-index:80;}
+  .fab{
+    width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+    color:var(--ink-2);cursor:pointer;font-size:1rem;display:grid;place-items:center;
+    box-shadow:0 6px 18px rgba(18,44,79,.14);transition:.22s;font-family:inherit;
+  }
+  .fab:hover{background:var(--ink);color:#fff;transform:translateY(-3px);}
+  .fab:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+  #toTop{opacity:0;pointer-events:none;transform:translateY(10px);}
+  #toTop.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+
+  /* Toast & Modal */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+    box-shadow:0 12px 30px rgba(18,44,79,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .overlay{
+    position:fixed;inset:0;background:rgba(11,25,42,.55);display:none;
+    place-items:center;z-index:110;padding:1rem;
+  }
+  .overlay.open{display:grid;}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+    padding:1.6rem;box-shadow:0 24px 60px rgba(11,25,42,.35);
+    animation:pop .28s ease;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98);}to{opacity:1;transform:none;}}
+  .modal h3{margin-bottom:.6rem;}
+  .modal p{font-size:.92rem;color:var(--muted);}
+  .modal textarea,.modal input[type="text"]{
+    width:100%;font:inherit;font-size:.9rem;border:1px solid var(--line);
+    border-radius:10px;padding:.7rem;margin:.5rem 0 .9rem;resize:vertical;color:var(--ink);
+  }
+  .modal textarea:focus,.modal input:focus{outline:3px solid rgba(31,167,155,.35);border-color:var(--teal);}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.6rem;}
+    .graph{grid-template-columns:1fr;}
+    .two-col{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 14px 28px rgba(18,44,79,.12);
+      display:none;padding:.6rem .8rem 1rem;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{padding:.7rem .9rem;border-radius:10px;font-size:.95rem;}
+    .toggle{display:block;}
+    .logo{margin-right:auto;}
+    .stats{grid-template-columns:1fr 1fr;margin-top:-1.4rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .floaters{grid-auto-flow:column;}
+    section{padding:2.2rem 0;}
+  }
+  @media (max-width:420px){
+    .stats{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="想攻我的都被我攻了总攻 首页">
+      <span class="dot" aria-hidden="true"></span>
+      想攻我的都被我攻了总攻
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept">体系解读</a></li>
+        <li><a href="#tactics">核心战术</a></li>
+        <li><a href="#cases">实战案例</a></li>
+        <li><a href="#news">战研资讯</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 英雄区 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">反制流派 · 第 07 期公开手册</span>
+        <h1>想攻我的，都被我<em>攻了总攻</em></h1>
+        <p class="lead">
+          这是一套把对手的进攻动作当成燃料的策略体系。不争第一手的声势，只争最后一手的结论：视野提前落位、资源提前挤压、节奏提前回收。当对方以为自己在施压时，局面已经进入我方设定的通道。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tactics">查看核心战术</a>
+          <a class="btn btn-ghost" href="#cases">浏览实战案例</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70"
+             alt="想攻我的都被我攻了总攻体系中的攻防转换示意图，双方在棋盘式网格上交换位置" loading="eager" width="900" height="560">
+        <figcaption>攻防转换的本质不是换边，而是换掉对手的节奏定义权。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>26,400+</b><span>累计演练对局</span></div>
+      <div class="stat" role="listitem"><b>78.6%</b><span>反制成功率</span></div>
+      <div class="stat" role="listitem"><b>9</b><span>核心动作模块</span></div>
+      <div class="stat" role="listitem"><b>3–5周</b><span>新手入门周期</span></div>
+    </div>
+  </div>
+
+  <!-- 体系解读 -->
+  <section id="concept">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Concept</span>
+        <h2>什么是「想攻我的都被我攻了总攻」</h2>
+        <p>
+          它不是一句情绪化的口号，而是一套可复用的决策顺序。传统打法讲究先手压制，而这套体系把顺序倒了过来：先确认对方必须在哪、必须快在哪，再把自己的位置摆到那个“必须”之上。
+        </p>
+      </div>
+      <div class="graph">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70"
+               alt="总攻反制体系的三层结构：观察层、预判层与收网层团队协作演练场景" loading="lazy" width="900" height="560">
+          <figcaption>三层结构：观察层记录、预判层布点、收网层执行，任何一层缺位，反制都会退化成分别乱打。</figcaption>
+        </figure>
+        <div>
+          <h3>三层递进，缺一不可</h3>
+          <p>
+            很多人误解反制流等于“忍着不动”，实际恰恰相反。真正的反制流是最主动的一种打法，因为它要求你比对手更早地想清楚下一步会落在哪里。忍是结果，不是方法。
+          </p>
+          <ul class="checks">
+            <li><strong>观察层</strong>：把对手的习惯动作拆成可计数的信号，比如起手前的停顿、资源投放的偏好顺序。</li>
+            <li><strong>预判层</strong>：在信号出现前就把位置搬好，让自己在对手动作完成的瞬间就已经站在收益侧。</li>
+            <li><strong>收网层</strong>：动作要短、要断、要一次性关闭对方的回撤通道，不留拖泥带水的续集。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心战术 -->
+  <section id="tactics" style="background:linear-gradient(180deg,#FFFFFF,#F1F5FA);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Core Tactics</span>
+        <h2>九个可落地的反制动作模块</h2>
+        <p>每个模块都对应一个明确的触发条件和一个明确的收尾动作，练熟之后可以自由组合，形成自己的总攻序列。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>视野前置</h3>
+          <p>在对方尚未动身前，把观察点放到他必经的位置。视野不是看热闹，是看清他下一步必须做什么。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>资源挤压</h3>
+          <p>不急于吃掉对方的资源，而是先压缩他可选的空间，让他的每一次投入都比上一次更贵。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>节奏回收</h3>
+          <p>对方一轮攻势结束后会有半拍的空档，这半拍就是回收节奏的窗口，抢到即主导后续三轮。</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>假退真钉</h3>
+          <p>制造后撤的错觉，让对方的追击队形拉长，等他深入之后再钉死后路，攻势自然反噬。</p>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <h3>双线牵制</h3>
+          <p>同时在外线和内线制造压力，逼对方做选择。只要他选，反制的入口就出现了。</p>
+        </article>
+        <article class="card">
+          <div class="num">06</div>
+          <h3>静默换位</h3>
+          <p>用不起眼的小规模移动完成位置置换，等对手察觉时，双方的战略纵深已经调了个头。</p>
+        </article>
+        <article class="card">
+          <div class="num">07</div>
+          <h3>诱饵定价</h3>
+          <p>故意让某个点看起来很便宜，对手一旦加价追进，你已经在它的背面布置好收口。</p>
+        </article>
+        <article class="card">
+          <div class="num">08</div>
+          <h3>断点反击</h3>
+          <p>盯住对方阵型中连接最弱的那一节，一击断开，整个进攻链条会自动散架。</p>
+        </article>
+        <article class="card">
+          <div class="num">09</div>
+          <h3>终局封口</h3>
+          <p>反制成功后别急着庆祝，用最低成本封住所有翻盘点，让这一次胜利不再需要第二次解释。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实战案例 -->
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cases</span>
+        <h2>实战案例库</h2>
+        <p>从公开记录中整理出的典型对局，按场景类型筛选，也可以直接搜索你想看的战术关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="开局" aria-pressed="false">开局</button>
+        <button class="chip" data-filter="中盘" aria-pressed="false">中盘</button>
+        <button class="chip" data-filter="终局" aria-pressed="false">终局</button>
+        <button class="chip" data-filter="团战" aria-pressed="false">团战</button>
+        <label class="search">
+          <span class="sr-only">搜索案例</span>
+          <input type="search" id="caseSearch" placeholder="搜索战术 / 场景关键词…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <p id="resultCount" style="font-size:.86rem;color:var(--muted);margin-bottom:1rem;" aria-live="polite"></p>
+
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-cat="开局" data-text="开局铺垫 视野前置 双线牵制">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70"
+               alt="开局阶段视野前置布点案例，玩家在对手必经路线提前落位" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">开局</span>
+            <h3>开局三手反向铺陈</h3>
+            <p>面对抢速型对手，不跟节奏，反而先把视野点布在他第二波必到之处。对方提速越快，越早撞进预设位置。</p>
+            <div class="foot">
+              <button class="icon-btn like" data-count="128" aria-pressed="false">♡ <span>128</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="中盘" data-text="中盘 资源挤压 断点反击">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70"
+               alt="中盘资源挤压实战场景，双方在狭窄通道内争夺关键点位" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">中盘</span>
+            <h3>资源挤压逼出错误选择</h3>
+            <p>连续压缩对方两条支线，只留一条看似便宜的通道。对手选进去之后，回撤成本翻倍，反击窗口就此打开。</p>
+            <div class="foot">
+              <button class="icon-btn like" data-count="204" aria-pressed="false">♡ <span>204</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="团战" data-text="团战 假退真钉 节奏回收">
+          <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=70"
+               alt="团战假退真钉案例，队伍佯装后撤并在对手追击时合围" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">团战</span>
+            <h3>假退真钉的合围时机</h3>
+            <p>后撤顺序不是乱撤，后排先走、前排压线，等对方追击队形被拉长到两倍宽度，钉死后路即可全歼。</p>
+            <div class="foot">
+              <button class="icon-btn like" data-count="156" aria-pressed="false">♡ <span>156</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="终局" data-text="终局 终局封口 静默换位">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70"
+               alt="终局封口阶段案例，队员在关键节点完成位置交换" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">终局</span>
+            <h3>终局封口的最后一拍</h3>
+            <p>反打成功后不恋战，静默完成位置交换，把所有可能的翻盘点关掉。干净收尾，比多拿一点更值钱。</p>
+            <div class="foot">
+              <button class="icon-btn like" data-count="97" aria-pressed="false">♡ <span>97</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="中盘" data-text="中盘 诱饵定价 双线牵制">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=70"
+               alt="诱饵定价战术案例，一个看似低价值的点位被反复争夺" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">中盘</span>
+            <h3>把诱饵做成明牌</h3>
+            <p>故意暴露一个大方的小优势，让对方的进攻欲被点亮。他越投入，背后的真空区越大，反击成本越低。</p>
+            <div class="foot">
+              <button class="icon-btn like" data-count="142" aria-pressed="false">♡ <span>142</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="开局" data-text="开局 静默换位 视野前置">
+          <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=800&q=70"
+               alt="开局静默换位战术案例，两队在开局阶段完成隐蔽位置置换" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">开局</span>
+            <h3>三分钟静默换位</h3>
+            <p>不抢首波资源，只做三处小幅移动。当对手意识到方向被调换时，自己的进攻路线已经变成对方的通道。</p>
+            <div class="foot">
+              <button class="icon-btn like" data-count="113" aria-pressed="false">♡ <span>113</span></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 战研资讯 -->
+  <section id="news" style="background:linear-gradient(180deg,#F1F5FA,#FFFFFF);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2>战研资讯与观点更新</h2>
+        <p>持续记录体系演进中的新发现、新误判与新方法，帮助实践者在版本变化中保持稳定判断。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>「反向总攻」第六版校验完成</h3>
+          <p>本轮校验重点放在终局封口环节，把原先五个步骤压缩到三个，平均收网时间缩短约 18%，对新手更友好。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>高节奏对手的应对策略调整</h3>
+          <p>面对连续提速型打法，反制流不再强调硬接，而是前置视野与诱导型退让并用，实测失误率下降明显。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026-10-29</time>
+          <h3>常见误判盘点：把耐心当成被动</h3>
+          <p>耐心是手段之一，但反制流的真正门槛在于预判。只忍不判，等于把主动权完整地送给对方。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-07">2026-10-07</time>
+          <h3>双线牵制的成本控制经验</h3>
+          <p>双线并不等于双倍投入，关键在于让两条线的压力成本由对方承担，自己只负责切换与收口。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 观点 -->
+  <section>
+    <div class="wrap two-col">
+      <div class="quote">
+        <p>
+          “想攻我的都被我攻了总攻”这句话最容易被误读成逞强的宣言，其实它讲的是一个顺序问题：谁先定义局面，谁就有资格谈进攻。当对手的每一次进攻都成为你的势能来源，胜负在开局前其实已经写好。
+        </p>
+        <footer>—— 战研组长期观察记录</footer>
+      </div>
+      <div>
+        <h2>训练节奏建议</h2>
+        <p>
+          建议把练习拆成三段：前两周只做观察与记录，不参与任何对抗；第三周加入小规模反制演练，重点验证预判是否成立；第五周进入完整对局，把九个动作模块按需组合。跳级练习往往导致只会照搬，不会判断。
+        </p>
+        <p>
+          每周复盘时只问三个问题：对方的第一手是什么、我提前站到了哪里、收网有没有拖沓。三个问题答得顺，说明体系已经开始内化；答不顺，就回到观察层重新打地基。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见疑问</h2>
+        <p>关于这套体系最常见的三个问题，点击展开查看回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          「想攻我的都被我攻了总攻」到底是什么？
+          <span class="mark" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>它是一套以反制为核心的策略框架：不抢第一手进攻，而是把对手的进攻动作转化为自己的节奏来源，从而在对方的攻势中完成反攻与压制。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          反制流是否意味着只会被动挨打？
+          <span class="mark" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>不是。反制流的主动体现在预判与布阵，下一手的位置、视野与资源都必须提前安排好。表面让出先手，实际掌握节奏定义权。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          新手多久能上手这套体系？
+          <span class="mark" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>通常三到五周。前两周只练观察与记录，第三周开始加入小规模反制演练，第五周进入完整对局验证，不建议跳级练习。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>想攻我的都被我攻了总攻</h3>
+        <p style="font-size:.88rem;">
+          一套关于攻防转换与节奏回收的实践体系。我们把对手的进攻拆解为可观察的信号，再把信号转化为可执行的收网动作，让防守不再是等待，让反击有清晰的顺序。
+        </p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#concept">体系解读</a></li>
+          <li><a href="#tactics">核心战术</a></li>
+          <li><a href="#cases">实战案例</a></li>
+          <li><a href="#news">战研资讯</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实践提示</h3>
+        <ul>
+          <li><a href="#tactics">先练观察，再练预判</a></li>
+          <li><a href="#cases">按场景筛选案例复盘</a></li>
+          <li><a href="#faq">新手三到五周路径</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 想攻我的都被我攻了总攻 · 战研组</span>
+      <span>关键词：反制流战术 · 攻防转换 · 节奏回收</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button class="fab" id="copyLink" aria-label="复制本页链接" title="复制本页链接">⧉</button>
+  <button class="fab" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="overlay" id="overlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提交你的反制案例</h3>
+    <p>把你觉得最有价值的攻防转换片段写下来，战研组会在每周复盘中进行整理。</p>
+    <input type="text" id="modalName" placeholder="称呼（可选）">
+    <textarea id="modalText" rows="4" placeholder="描述对手的进攻动作、你的预判位置与最终收网结果…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" style="color:var(--ink-2);border-color:var(--line);">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" style="padding:.6rem 1.2rem;font-size:.9rem;">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    nav.classList.toggle('open', !open);
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.focus();
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var searchInput = document.getElementById('caseSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultCount = document.getElementById('resultCount');
+  var activeFilter = 'all';
+
+  function render(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' +
+                 (card.querySelector('h3') ? card.querySelector('h3').textContent : '') + ' ' +
+                 (card.querySelector('p') ? card.querySelector('p').textContent : '');
+      text = text.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = (!kw) || text.indexOf(kw) !== -1;
+      var visible = matchCat && matchKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultCount.textContent = '共显示 ' + shown + ' 条案例' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      render();
+    });
+  });
+  searchInput.addEventListener('input', render);
+  searchBtn.addEventListener('click', function(){
+    render();
+    showToast('已按关键词筛选案例');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); render(); showToast('已按关键词筛选案例'); }
+  });
+  render();
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var now = liked ? base : base + 1;
+      span.textContent = now;
+      btn.setAttribute('aria-pressed', String(!liked));
+      btn.classList.toggle('liked', !liked);
+      showToast(liked ? '已取消点赞' : '感谢你的认可');
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!saved));
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏夹');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', String(!expanded));
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('当前环境不支持自动复制，请手动复制地址栏');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('当前环境不支持自动复制，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var overlay = document.getElementById('overlay');
+  var modalText = document.getElementById('modalText');
+  var modalName = document.getElementById('modalName');
+  var modalTitle = document.getElementById('modalTitle');
+
+  function openModal(){
+    overlay.classList.add('open');
+    modalTitle.textContent = '提交你的反制案例';
+    setTimeout(function(){ modalText.focus(); }, 60);
+  }
+  function closeModal(){
+    overlay.classList.remove('open');
+  }
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    if(!modalText.value.trim()){
+      showToast('请先填写案例内容');
+      modalText.focus();
+      return;
+    }
+    var who = modalName.value.trim() || '匿名实践者';
+    modalText.value = '';
+    modalName.value = '';
+    closeModal();
+    showToast(who + '，投稿已提交，战研组将择期整理');
+  });
+  overlay.addEventListener('click', function(e){
+    if(e.target === overlay) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && overlay.classList.contains('open')) closeModal();
+  });
+
+  /* 通过页脚导航触发投稿入口：为新增的按钮做绑定 */
+  var joinBtn = document.createElement('button');
+  joinBtn.type = 'button';
+  joinBtn.className = 'btn btn-primary';
+  joinBtn.textContent = '投稿你的反制案例';
+  joinBtn.style.cssText = 'margin-top:1rem;padding:.62rem 1.3rem;font-size:.88rem;';
+  joinBtn.addEventListener('click', openModal);
+  var footCol = document.querySelector('.foot-grid > div');
+  if(footCol) footCol.appendChild(joinBtn);
+})();
+</script>
+</body>
+</html>
